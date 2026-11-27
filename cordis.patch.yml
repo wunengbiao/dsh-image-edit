@@ -1,0 +1,9 @@
+# dsh-image-edit bundle layer: one host+client row.
+# Override the export format in your profile patch with:
+# - id: dsh-image-edit
+#   config: { format: webp }
+- insert:
+    - id: dsh-image-edit
+      name: 'dsh-image-edit'
+      config:
+        format: png

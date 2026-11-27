@@ -1,0 +1,68 @@
+{
+  "name": "dsh-image-edit",
+  "version": "0.1.0",
+  "description": "DSH 插件：点击输入框中的图片缩略图即可打开标注编辑器（画笔、直线、箭头、矩形、椭圆、序号、马赛克、文字），保存后替换原附件。DeepSeek Harness plugin that lets you annotate composer image attachments before sending.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "image",
+    "annotate",
+    "edit",
+    "markup"
+  ],
+  "author": "orion",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "icon": "icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wunengbiao/dsh-image-edit.git"
+  },
+  "homepage": "https://github.com/wunengbiao/dsh-image-edit#readme",
+  "bugs": {
+    "url": "https://github.com/wunengbiao/dsh-image-edit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
